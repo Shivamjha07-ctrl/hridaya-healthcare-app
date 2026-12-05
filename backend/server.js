@@ -33,7 +33,7 @@ io.on("connection", (socket) => {
   });
 });
 
-app.get("/health", (_req, res) => res.json({ status: "ok", service: "dhadkan-backend" }));
+app.get("/health", (_req, res) => res.json({ status: "ok", service: "hridaya-backend" }));
 
 // Vitals ingestion + real-time critical alert push
 app.post("/api/vitals", async (req, res) => {
@@ -102,13 +102,13 @@ app.post("/api/transcriptions", (req, res) => {
 });
 
 const PORT = process.env.PORT || 4000;
-const MONGO_URI = process.env.MONGO_URI || "mongodb://127.0.0.1:27017/dhadkan";
+const MONGO_URI = process.env.MONGO_URI || "mongodb://127.0.0.1:27017/hridaya";
 
 if (require.main === module) {
   mongoose
     .connect(MONGO_URI)
     .then(() => {
-      server.listen(PORT, () => console.log(`Dhadkan backend running on port ${PORT}`));
+      server.listen(PORT, () => console.log(`Hridaya backend running on port ${PORT}`));
     })
     .catch((err) => {
       console.error("MongoDB connection failed:", err.message);

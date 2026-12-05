@@ -2,16 +2,16 @@ import 'package:flutter/material.dart';
 import 'screens/dashboard_screen.dart';
 
 void main() {
-  runApp(const DhadkanApp());
+  runApp(const HridayaApp());
 }
 
-class DhadkanApp extends StatelessWidget {
-  const DhadkanApp({super.key});
+class HridayaApp extends StatelessWidget {
+  const HridayaApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Dhadkan Healthcare',
+      title: 'Hridaya Healthcare',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF0E7490)),

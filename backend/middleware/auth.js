@@ -17,7 +17,7 @@ function requireRole(...allowedRoles) {
   return (req, res, next) => {
     const authHeader = req.headers.authorization || "";
     const token = authHeader.startsWith("Bearer ") ? authHeader.slice(7) : "";
-    const secret = process.env.AUTH_SECRET || "dhadkan-dev-secret";
+    const secret = process.env.AUTH_SECRET || "hridaya-dev-secret";
     try {
       const claims = verifyHmacToken(token, secret);
       if (!claims || (allowedRoles.length > 0 && !allowedRoles.includes(claims.role))) {

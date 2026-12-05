@@ -12,4 +12,4 @@ assert.ok(critical.some((a) => a.metric === "SpO2" && a.severity === "CRITICAL")
 assert.ok(critical.some((a) => a.metric === "HeartRate" && a.severity === "CRITICAL"));
 assert.ok(critical.some((a) => a.metric === "BloodPressure" && a.severity === "HIGH"));
 
-console.log("[PASS] Dhadkan backend alertEngine unit tests passed!");
+console.log("[PASS] Hridaya backend alertEngine unit tests passed!");

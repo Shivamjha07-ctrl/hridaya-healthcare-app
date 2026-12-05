@@ -1,4 +1,4 @@
-name: dhadkan_healthcare
+name: hridaya_healthcare
 description: Remote patient vitals monitoring, ECG upload, transcription, and real-time critical alerts.
 publish_to: "none"
 version: 1.0.0+1

@@ -1,4 +1,4 @@
-# Clinical System Architecture & Future Scope — Dhadkan
+# Clinical System Architecture & Future Scope — Hridaya
 
 ## Real-Time Care Loop
 ```mermaid

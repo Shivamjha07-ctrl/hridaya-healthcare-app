@@ -1,7 +1,7 @@
 {
-  "name": "dhadkan-backend",
+  "name": "hridaya-backend",
   "version": "1.0.0",
-  "description": "Express, MongoDB, and Socket.IO backend for Dhadkan Healthcare Application",
+  "description": "Express, MongoDB, and Socket.IO backend for Hridaya Healthcare Application",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

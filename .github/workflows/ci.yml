@@ -1,4 +1,4 @@
-name: Dhadkan Backend CI
+name: Hridaya Backend CI
 
 on: [push, pull_request]
 

@@ -18,7 +18,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('Dhadkan — Patient ${widget.patientId}')),
+      appBar: AppBar(title: Text('Hridaya — Patient ${widget.patientId}')),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [

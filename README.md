@@ -1,4 +1,4 @@
-# Dhadkan — Full-Stack Remote Patient Monitoring & Healthcare Application
+# Hridaya — Full-Stack Remote Patient Monitoring & Healthcare Application
 
 ![Flutter](https://img.shields.io/badge/Frontend-Flutter-02569B.svg)
 ![Node.js](https://img.shields.io/badge/Backend-Express%20%2B%20Socket.IO-339933.svg)

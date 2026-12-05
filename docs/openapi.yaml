@@ -1,6 +1,6 @@
 openapi: 3.0.3
 info:
-  title: Dhadkan Healthcare API
+  title: Hridaya Healthcare API
   version: 1.0.0
   description: REST + Socket.IO backend for remote patient vitals, ECG uploads, medications, and consultation transcription.
 paths:
